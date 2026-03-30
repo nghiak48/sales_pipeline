@@ -73,10 +73,6 @@ sales_pipeline/
 
 ## 🚀 Getting Started
 
-### Prerequisites
-
-- [Docker Desktop](https://www.docker.com/products/docker-desktop/) installed and running
-
 ### 1. Clone the repo
 
 ```bash
